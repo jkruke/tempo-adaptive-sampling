@@ -1,0 +1,7 @@
+protobuf == 3.20.3 # 3.20.x or lower is required to work with current jaeger proto generated code
+grpcio
+logfmter
+requests
+pandas
+fastapi[standard]
+uvicorn[standard]
